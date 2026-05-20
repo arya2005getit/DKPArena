@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DKP Arena | Subscriptions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html">DKP Arena</a>
+      <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="tournaments.html">Tournaments</a>
+        <a class="active" href="subscriptions.html">Subscriptions</a>
+        <a href="live.html">Live</a>
+        <a href="wallet.html">Wallet</a>
+      </nav>
+      <div class="topbar-right"><div class="chip">Perks <strong data-token-count>0</strong></div><div class="chip">Plan <strong data-subscription>Free</strong></div><a class="profile-link" href="profile.html">P</a></div>
+    </header>
+    <main class="main">
+      <section class="hero" style="background: linear-gradient(120deg, rgba(7, 12, 25, 0.96), rgba(19, 31, 58, 0.88));">
+        <span class="eyebrow">Subscription Shop</span>
+        <h1>Choose your ascension tier.</h1>
+        <p>Subscriptions update instantly in localStorage and unlock perks across the wallet, profile, tournament, and live pages.</p>
+      </section>
+      <div class="section-header"><h2 class="section-title">Membership Plans</h2></div>
+      <section class="subscriptions-grid">
+        <article class="card subscription-card" data-subscription-card="Free"><span class="badge secondary">Starter access</span><h3 class="subscription-name">Free</h3><div class="subscription-price">0</div><ul class="plan-features"><li>Public live streams</li><li>Standard tournament queue</li><li>Basic profile stats</li></ul><button class="btn btn-secondary" onclick="upgradeSubscription('Free', 0)">Keep Free</button></article>
+        <article class="card subscription-card" data-subscription-card="Prime"><span class="badge primary">Most popular</span><h3 class="subscription-name">Prime</h3><div class="subscription-price">400 perks</div><ul class="plan-features"><li>Priority registration</li><li>Subscriber drops on live streams</li><li>Prime tag in chat</li></ul><button class="btn btn-primary" onclick="upgradeSubscription('Prime', 400)">Activate Prime</button></article>
+        <article class="card subscription-card" data-subscription-card="Elite"><span class="badge live">Pro tier</span><h3 class="subscription-name">Elite</h3><div class="subscription-price">900 perks</div><ul class="plan-features"><li>All Prime rewards</li><li>Boosted reward multiplier</li><li>Elite badge on profile and chat</li></ul><button class="btn btn-primary" onclick="upgradeSubscription('Elite', 900)">Go Elite</button></article>
+      </section>
+      <div class="section-header"><h2 class="section-title">Perk Bundles</h2></div>
+      <section class="bundle-grid">
+        <article class="card bundle-card"><strong class="card-title">Starter Pack</strong><p>Quick wallet top-up for small registrations.</p><button class="btn btn-secondary" onclick="buyTokens(250)">Add 250 perks</button></article>
+        <article class="card bundle-card"><strong class="card-title">Slayer Bundle</strong><p>Best balance for one plan upgrade and a qualifier entry.</p><button class="btn btn-secondary" onclick="buyTokens(600)">Add 600 perks</button></article>
+        <article class="card bundle-card"><strong class="card-title">Elite Core</strong><p>Fast path to Elite plus extra tournament registrations.</p><button class="btn btn-secondary" onclick="buyTokens(1200)">Add 1200 perks</button></article>
+      </section>
+    </main>
+    <nav class="mobile-nav">
+      <a href="index.html">Home</a>
+      <a href="tournaments.html">Tourneys</a>
+      <a class="active" href="subscriptions.html">Plans</a>
+      <a href="live.html">Live</a>
+      <a href="profile.html">Profile</a>
+    </nav>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
+

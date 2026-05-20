@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DKP Arena | Wallet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html">DKP Arena</a>
+      <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="tournaments.html">Tournaments</a>
+        <a href="subscriptions.html">Subscriptions</a>
+        <a href="live.html">Live</a>
+        <a class="active" href="wallet.html">Wallet</a>
+      </nav>
+      <div class="topbar-right"><div class="chip">Plan <strong data-subscription>Free</strong></div><a class="profile-link" href="profile.html">P</a></div>
+    </header>
+    <main class="main">
+      <h1 class="page-title">Wallet & Perks</h1>
+      <p class="lead">Fund your prototype account, then use perks for subscriptions and tournament registration.</p>
+      <div class="grid grid-2">
+        <article class="card wallet-card"><strong class="card-title">Current Balance</strong><div class="stat-value"><span data-token-count>0</span> perks</div><div class="wallet-actions"><button class="btn btn-primary" onclick="buyTokens(250)">Add 250</button><button class="btn btn-secondary" onclick="buyTokens(500)">Add 500</button><button class="btn btn-secondary" onclick="buyTokens(1000)">Add 1000</button></div></article>
+        <article class="card wallet-card"><strong class="card-title">Spending Routes</strong><p>Use perks to reserve tournament slots, activate Prime or Elite, and test balance changes across the prototype.</p><div class="inline-actions"><a class="btn btn-secondary" href="tournaments.html">Go to Tournaments</a><a class="btn btn-secondary" href="subscriptions.html">View Plans</a></div></article>
+      </div>
+      <div class="section-header"><h2 class="section-title">Transaction Activity</h2></div>
+      <section class="activity-list" data-activity-list></section>
+    </main>
+    <nav class="mobile-nav">
+      <a href="index.html">Home</a>
+      <a href="tournaments.html">Tourneys</a>
+      <a href="subscriptions.html">Plans</a>
+      <a href="live.html">Live</a>
+      <a href="profile.html">Profile</a>
+    </nav>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
+

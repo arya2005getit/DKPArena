@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DKP Arena | Practice</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html">DKP Arena</a>
+      <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="tournaments.html">Tournaments</a>
+        <a href="subscriptions.html">Subscriptions</a>
+        <a href="live.html">Live</a>
+        <a href="wallet.html">Wallet</a>
+      </nav>
+      <div class="topbar-right"><div class="chip">Perks <strong data-token-count>0</strong></div><a class="profile-link" href="profile.html">P</a></div>
+    </header>
+    <main class="main">
+      <h1 class="page-title">Practice Arena</h1>
+      <p class="lead">Use practice to simulate reward earning. Each session adds perks and writes to your recent activity feed.</p>
+      <div class="grid grid-2">
+        <article class="card"><strong class="card-title">Reaction Training</strong><p>Short-form warmups for mechanics and consistency.</p><button class="btn btn-primary" onclick="earnTokens(40)">Complete Drill</button></article>
+        <article class="card"><strong class="card-title">Tactical Review</strong><p>Mock VOD analysis session with rewards for daily streaks.</p><button class="btn btn-secondary" onclick="earnTokens(75)">Claim Review Reward</button></article>
+      </div>
+      <div class="section-header"><h2 class="section-title">Recent Activity</h2></div>
+      <section class="activity-list" data-activity-list></section>
+    </main>
+    <nav class="mobile-nav">
+      <a href="index.html">Home</a>
+      <a href="tournaments.html">Tourneys</a>
+      <a href="subscriptions.html">Plans</a>
+      <a href="live.html">Live</a>
+      <a href="profile.html">Profile</a>
+    </nav>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
+

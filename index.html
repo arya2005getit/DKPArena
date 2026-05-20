@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DKP Arena | Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html">DKP Arena</a>
+      <nav class="menu">
+        <a class="active" href="index.html">Home</a>
+        <a href="tournaments.html">Tournaments</a>
+        <a href="subscriptions.html">Subscriptions</a>
+        <a href="live.html">Live</a>
+        <a href="wallet.html">Wallet</a>
+      </nav>
+      <div class="topbar-right">
+        <div class="chip">Perks <strong data-token-count>0</strong></div>
+        <div class="chip">Plan <strong data-subscription>Free</strong></div>
+        <a class="profile-link" href="profile.html">P</a>
+      </div>
+    </header>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="sidebar-card">
+          <div class="user-tag">Player Profile</div>
+          <h3 data-user-name>Phantom_Ace</h3>
+          <p class="muted" data-user-level>Elite Competitor</p>
+          <p class="muted small">Team: <span data-user-team>Kinetic Reapers</span></p>
+        </div>
+        <nav>
+          <a class="active" href="index.html">Command Center</a>
+          <a href="tournaments.html">Tournament Queue</a>
+          <a href="practice.html">Practice Arena</a>
+          <a href="live.html">Live Hub</a>
+          <a href="subscriptions.html">Prime Access</a>
+          <a href="profile.html">Profile</a>
+        </nav>
+        <footer><button class="btn btn-secondary" onclick="logout()">Logout</button></footer>
+      </aside>
+      <main class="main">
+        <section class="hero">
+          <span class="eyebrow">Tournament Streaming Prototype</span>
+          <h1>Run your esports season from one command center.</h1>
+          <p>This prototype connects live streaming, tournament registration, wallet perks, and subscription tiers into one local demo. Register for events, upgrade your plan, and jump into a mock live broadcast.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="live.html">Watch Live Finals</a>
+            <a class="btn btn-secondary" href="subscriptions.html">Upgrade Membership</a>
+          </div>
+        </section>
+        <section class="stats-grid">
+          <article class="card"><div class="muted">Current Membership</div><div class="stat-value" data-subscription>Free</div></article>
+          <article class="card"><div class="muted">Wallet Balance</div><div class="stat-value"><span data-token-count>0</span> perks</div></article>
+          <article class="card"><div class="muted">Live Finals Audience</div><div class="stat-value" data-viewers>0 watching</div></article>
+          <article class="card"><div class="muted">Rank Progress</div><div class="stat-value">Gold III</div><div class="progress" style="margin-top:14px;"><div class="bar" style="width:80%"></div></div></article>
+        </section>
+        <div class="section-header"><h2 class="section-title">Featured Tournaments</h2><a class="muted" href="tournaments.html">Browse all events</a></div>
+        <section class="tournament-grid">
+          <article class="card tournament-card">
+            <div class="status-row"><span class="badge live">Live now</span><span class="badge secondary">2.4K queue</span></div>
+            <strong class="card-title">Global Apex Invitationals</strong>
+            <p>Grand finals stream is live with drops enabled for Prime and Elite members.</p>
+            <div class="inline-actions"><a class="btn btn-primary" href="live.html">Enter Stream</a><button class="btn btn-secondary" onclick="joinTournament('Global Apex Invitationals', 300)">Register</button></div>
+          </article>
+          <article class="card tournament-card">
+            <div class="status-row"><span class="badge primary">Open bracket</span></div>
+            <strong class="card-title">Cyber Strike Open</strong>
+            <p>Solo and duo qualifiers with automated seeding, match reminders, and bracket tracking.</p>
+            <div class="inline-actions"><button class="btn btn-primary" onclick="joinTournament('Cyber Strike Open', 180)">Reserve Slot</button></div>
+          </article>
+          <article class="card tournament-card">
+            <div class="status-row"><span class="badge secondary">Prime boosted</span></div>
+            <strong class="card-title">Midnight Siege Cup</strong>
+            <p>Subscribers get priority registration and double reward drops during match day.</p>
+            <div class="inline-actions"><a class="btn btn-secondary" href="subscriptions.html">Unlock Boosts</a></div>
+          </article>
+        </section>
+        <div class="section-header"><h2 class="section-title">Recent Activity</h2></div>
+        <section class="activity-list" data-activity-list></section>
+      </main>
+    </div>
+    <nav class="mobile-nav">
+      <a class="active" href="index.html">Home</a>
+      <a href="tournaments.html">Tourneys</a>
+      <a href="subscriptions.html">Plans</a>
+      <a href="live.html">Live</a>
+      <a href="profile.html">Profile</a>
+    </nav>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
+

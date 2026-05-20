@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DKP Arena | Live Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html">DKP Arena</a>
+      <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="tournaments.html">Tournaments</a>
+        <a href="subscriptions.html">Subscriptions</a>
+        <a class="active" href="live.html">Live</a>
+        <a href="wallet.html">Wallet</a>
+      </nav>
+      <div class="topbar-right"><div class="chip">Plan <strong data-subscription>Free</strong></div><div class="chip"><strong data-viewers>0 watching</strong></div><a class="profile-link" href="profile.html">P</a></div>
+    </header>
+    <main class="main">
+      <div class="section-header"><div><h1 class="page-title" style="margin:0;">Live Tournament Stream</h1><p class="lead">A working stream prototype with local controls, live viewer stats, and chat state.</p></div></div>
+      <section class="stream-layout">
+        <div class="grid" style="gap:24px;">
+          <div class="stream-player">
+            <div class="stream-overlay">
+              <div class="status-row"><span class="badge live" data-stream-status>Broadcast live</span><span class="badge secondary">Grand Finals</span></div>
+              <div class="viewer-badge">Global Apex Invitationals</div>
+              <div class="control-bar"><button class="btn btn-primary" data-stream-toggle data-paused="false" onclick="toggleStream()">Pause Stream</button><div class="control-pill">1080p observer feed</div><div class="control-pill" data-viewers>0 watching</div></div>
+            </div>
+          </div>
+          <article class="card stream-card"><div class="status-row"><span class="badge primary">Match Spotlight</span><span class="badge secondary">Drops enabled</span></div><strong class="card-title">Kinetic Global vs Rogue Pulse</strong><p>The stream page simulates a broadcast surface for tournaments. Use it to demo match playback, live audience metrics, and subscriber-only chat perks.</p><div class="inline-actions"><button class="btn btn-secondary" onclick="joinTournament('Live Finals Backup Slot', 120)">Join Backup Slot</button><a class="btn btn-primary" href="subscriptions.html">Upgrade for Drops</a></div></article>
+        </div>
+        <aside class="card chat-panel">
+          <div class="chat-header"><strong class="card-title" style="margin:0;">Live Chat</strong><div class="muted small">Prime and Elite tags are reflected in your local profile state.</div></div>
+          <div class="chat-messages" data-chat-messages></div>
+          <div class="chat-footer"><form class="chat-form" data-chat-form><textarea data-chat-input placeholder="Send a message to the arena..."></textarea><button class="btn btn-primary" type="submit">Post Message</button></form></div>
+        </aside>
+      </section>
+    </main>
+    <nav class="mobile-nav">
+      <a href="index.html">Home</a>
+      <a href="tournaments.html">Tourneys</a>
+      <a href="subscriptions.html">Plans</a>
+      <a class="active" href="live.html">Live</a>
+      <a href="profile.html">Profile</a>
+    </nav>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
+

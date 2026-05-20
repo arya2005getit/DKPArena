@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DKP Arena | Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html">DKP Arena</a>
+      <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="tournaments.html">Tournaments</a>
+        <a href="subscriptions.html">Subscriptions</a>
+        <a href="live.html">Live</a>
+        <a href="wallet.html">Wallet</a>
+      </nav>
+      <div class="topbar-right"><div class="chip">Perks <strong data-token-count>0</strong></div><div class="chip">Plan <strong data-subscription>Free</strong></div></div>
+    </header>
+    <main class="main">
+      <h1 class="page-title">Player Profile</h1>
+      <p class="lead">Your subscription tier, wallet state, and recent registrations are connected here.</p>
+      <section class="profile-grid">
+        <article class="card profile-card profile-summary">
+          <div class="avatar">P</div>
+          <h2 style="margin:0 0 6px;" data-user-name>Phantom_Ace</h2>
+          <p class="muted" style="margin:0 0 16px;" data-user-level>Elite Competitor</p>
+          <span class="badge primary" data-subscription>Free</span>
+          <div class="progress" style="margin-top:18px;"><div class="bar" style="width:74%"></div></div>
+          <p class="muted small" style="margin-top:12px;">Season progress 74%</p>
+          <div class="wallet-actions" style="justify-content:center;"><button class="btn btn-secondary" onclick="goBack()">Go Back</button><button class="btn btn-danger" onclick="logout()">Logout</button></div>
+        </article>
+        <div class="grid" style="gap:24px;">
+          <article class="card profile-card"><strong class="card-title">Profile Details</strong><div class="kv"><div class="kv-row"><span>Email</span><strong data-user-email>player@email.com</strong></div><div class="kv-row"><span>Region</span><strong data-user-region>Asia Pacific</strong></div><div class="kv-row"><span>Team</span><strong data-user-team>Kinetic Reapers</strong></div><div class="kv-row"><span>Wallet</span><strong><span data-token-count>0</span> perks</strong></div></div></article>
+          <article class="card profile-card"><strong class="card-title">Career Snapshot</strong><div class="stats-grid" style="margin-top:18px;"><div><div class="muted">Win Rate</div><div class="stat-value">68.4%</div></div><div><div class="muted">Events</div><div class="stat-value">41</div></div><div><div class="muted">Streams Watched</div><div class="stat-value">128</div></div></div></article>
+        </div>
+      </section>
+      <div class="section-header"><h2 class="section-title">Activity Feed</h2></div>
+      <section class="activity-list" data-activity-list></section>
+    </main>
+    <nav class="mobile-nav">
+      <a href="index.html">Home</a>
+      <a href="tournaments.html">Tourneys</a>
+      <a href="subscriptions.html">Plans</a>
+      <a href="live.html">Live</a>
+      <a class="active" href="profile.html">Profile</a>
+    </nav>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
+

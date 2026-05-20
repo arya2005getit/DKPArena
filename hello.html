@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>DKP Arena | Pro-Level Esports Platform</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&amp;family=Inter:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #060e20;
+            color: #dee5ff;
+        }
+        .headline-font {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        .glass-panel {
+            background: rgba(25, 37, 64, 0.6);
+            backdrop-filter: blur(24px);
+        }
+        .primary-gradient {
+            background: linear-gradient(45deg, #ba9eff, #8455ef);
+        }
+        .glow-hover:hover {
+            box-shadow: 0 0 20px rgba(186, 158, 255, 0.15);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#39000b",
+                        "secondary-container": "#00687a",
+                        "tertiary-container": "#fc4563",
+                        "inverse-on-surface": "#4d556b",
+                        "on-tertiary-container": "#100001",
+                        "on-error-container": "#ffb2b9",
+                        "surface-container": "#0f1930",
+                        "outline": "#6d758c",
+                        "secondary-fixed-dim": "#48d4f3",
+                        "surface-container-highest": "#192540",
+                        "tertiary-fixed-dim": "#ff7986",
+                        "tertiary": "#ff6f7e",
+                        "tertiary-fixed": "#ff9099",
+                        "on-primary-fixed": "#000000",
+                        "on-surface-variant": "#a3aac4",
+                        "primary-fixed-dim": "#a27cff",
+                        "error-container": "#a70138",
+                        "surface-container-low": "#091328",
+                        "on-primary": "#39008c",
+                        "on-secondary": "#004b58",
+                        "on-error": "#490013",
+                        "surface-container-lowest": "#000000",
+                        "error-dim": "#d73357",
+                        "primary": "#ba9eff",
+                        "primary-container": "#ae8dff",
+                        "error": "#ff6e84",
+                        "tertiary-dim": "#ff6f7e",
+                        "on-secondary-fixed": "#003a45",
+                        "on-tertiary": "#490010",
+                        "inverse-surface": "#faf8ff",
+                        "background": "#060e20",
+                        "secondary-dim": "#40ceed",
+                        "surface": "#060e20",
+                        "on-background": "#dee5ff",
+                        "primary-fixed": "#ae8dff",
+                        "surface-tint": "#ba9eff",
+                        "outline-variant": "#40485d",
+                        "primary-dim": "#8455ef",
+                        "on-tertiary-fixed-variant": "#780021",
+                        "on-secondary-fixed-variant": "#005969",
+                        "surface-bright": "#1f2b49",
+                        "surface-container-high": "#141f38",
+                        "secondary": "#53ddfc",
+                        "surface-dim": "#060e20",
+                        "surface-variant": "#192540",
+                        "on-primary-container": "#2b006e",
+                        "secondary-fixed": "#65e1ff",
+                        "inverse-primary": "#6e3bd7",
+                        "on-surface": "#dee5ff",
+                        "on-secondary-container": "#ecfaff",
+                        "on-primary-fixed-variant": "#370086"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar (JSON Managed) -->
+<nav class="bg-[#000000] fixed top-0 w-full z-50 h-16 border-b-[2px] border-[#6d758c]/15 flex justify-between items-center px-6">
+<div class="text-2xl font-bold tracking-tighter text-[#ba9eff] uppercase headline-font">DKP Arena</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-['Space_Grotesk'] tracking-tight text-[#6d758c] hover:text-[#ba9eff] transition-colors duration-200 uppercase text-sm" href="#">Compete</a>
+<a class="font-['Space_Grotesk'] tracking-tight text-[#6d758c] hover:text-[#ba9eff] transition-colors duration-200 uppercase text-sm" href="#">Practice</a>
+<a class="font-['Space_Grotesk'] tracking-tight text-[#6d758c] hover:text-[#ba9eff] transition-colors duration-200 uppercase text-sm" href="#">Watch</a>
+<a class="font-['Space_Grotesk'] tracking-tight text-[#6d758c] hover:text-[#ba9eff] transition-colors duration-200 uppercase text-sm" href="#">Shop</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-[#6d758c] hover:text-[#ba9eff] transition-transform active:scale-90" data-icon="account_balance_wallet">account_balance_wallet</button>
+<button class="material-symbols-outlined text-[#6d758c] hover:text-[#ba9eff] transition-transform active:scale-90" data-icon="workspace_premium">workspace_premium</button>
+<img alt="User avatar" class="w-8 h-8 rounded-full border border-primary/30" data-alt="professional esports player avatar with futuristic purple status ring and clean studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeaEemDiDRhbv882iRZu--YQMc7YKJ_q_5C5gWr_-B7r_vdktD5ojaHMciZ5wr5tFnvL-atfO_2a-KTh7mN_BqksDZ4qZQ8MR1hjNKZTDMnFfIEHUgKuN3F5bEUD4bkGSD1HXRyJgI2c6kdyb2hlPBHg4drtGYE4-jIC6O6Q1Fs_HdxBnhnpFrPRBoBsi0zui3VIFaSsHhm-laCgn-JygKrvmvYv7a5L6urxJbCcWyH43Aclw9_2vNIIqxdmlFJ0aaEsF4OPkHEFg"/>
+</div>
+</nav>
+<main class="pt-16">
+<!-- Hero Section: Hyper-Performance Immersion -->
+<section class="relative h-[921px] flex items-center overflow-hidden bg-surface-container-lowest">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-40 mix-blend-luminosity" data-alt="ultra-modern gaming arena with glowing neon purple and cyan lights, cinematic wide angle, high contrast atmospheric haze" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9OcLlJ3rLQ23d3CnuxHLCVdZThUrotqk93zn2nW3E8qM6Hyf2XFCcbsC2vZZErI5amh3izIbNQ_SNdiBH96rA-0JHQiN2BZOROq4EfIniQiS3y-usz7TaB4-njkzLJAjfudTJUupRol_V2xBC2eoMfWPAZjbglm8Vjww0LnT_ripkzmIXUVBB16167uhCL-HwWeL8doBqjvUTJC4SEwZFgm0Z1zu-5Mu1eJkvRiYwMy1rXR9NMh99WuvLA9MMUktdh831FLkQEmo"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/80 to-transparent"></div>
+</div>
+<div class="container mx-auto px-6 relative z-10 grid md:grid-cols-12 gap-8 items-center">
+<div class="md:col-span-7 space-y-6">
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-surface-container-highest border-l-4 border-secondary">
+<span class="text-[10px] font-bold tracking-[0.2em] text-secondary uppercase">Evolutionary Performance</span>
+</div>
+<h1 class="text-6xl md:text-8xl font-bold headline-font tracking-tighter leading-[0.9] text-on-surface">
+                        ASCEND TO <br/>
+<span class="text-primary italic">ELITE STATUS</span>
+</h1>
+<p class="max-w-md text-on-surface-variant font-body text-lg leading-relaxed">
+                        Experience the raw energy of competitive gaming. DKP Arena delivers zero-latency matchmaking and pro-grade analytics for the next generation of athletes.
+                    </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="px-8 py-4 primary-gradient text-on-primary-fixed font-bold headline-font text-sm tracking-widest uppercase rounded-md glow-hover transition-all active:scale-95">
+                            Join the Arena
+                        </button>
+<button class="px-8 py-4 border border-outline-variant/30 text-primary font-bold headline-font text-sm tracking-widest uppercase rounded-md hover:bg-surface-container-high transition-all">
+                            View Rankings
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento Grid: Features -->
+<section class="py-24 bg-surface px-6">
+<div class="container mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<!-- Feature 1: Play Anywhere -->
+<div class="md:col-span-2 bg-surface-container p-8 relative overflow-hidden group">
+<div class="relative z-10 flex flex-col h-full justify-between gap-12">
+<div>
+<span class="material-symbols-outlined text-secondary text-4xl mb-4" data-icon="devices">devices</span>
+<h3 class="text-3xl headline-font font-bold mb-4 uppercase">Play Anywhere</h3>
+<p class="text-on-surface-variant max-w-sm">Seamless cross-platform integration. Start on PC, dominate on mobile, finish on console without missing a beat.</p>
+</div>
+<div class="text-secondary font-bold text-[10px] tracking-widest uppercase flex items-center gap-2 group-hover:translate-x-2 transition-transform">
+                                Sync your account <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<div class="absolute -right-10 -bottom-10 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-[200px]" data-icon="language">language</span>
+</div>
+</div>
+<!-- Feature 2: Practice -->
+<div class="bg-surface-container-high p-8 flex flex-col justify-between border-b-2 border-primary/20">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="psychology">psychology</span>
+<div>
+<h3 class="text-xl headline-font font-bold mb-2 uppercase">Neural Training</h3>
+<p class="text-on-surface-variant text-sm">AI-driven feedback loops to sharpen your reaction times and tactical decision-making.</p>
+</div>
+</div>
+<!-- Feature 3: Rewards -->
+<div class="bg-surface-container-high p-8 flex flex-col justify-between">
+<span class="material-symbols-outlined text-tertiary text-4xl" data-icon="payments">payments</span>
+<div>
+<h3 class="text-xl headline-font font-bold mb-2 uppercase">Instant Payouts</h3>
+<p class="text-on-surface-variant text-sm">Withdraw your tournament winnings instantly to your wallet with zero commission fees.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Live Tournaments: Asymmetric Stats -->
+<section class="py-24 bg-surface-container-low overflow-hidden">
+<div class="container mx-auto px-6">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-4">
+<div>
+<h2 class="text-4xl md:text-5xl headline-font font-bold tracking-tighter uppercase">Live Tournaments</h2>
+<div class="h-1 w-24 bg-secondary mt-2"></div>
+</div>
+<a class="text-secondary font-bold tracking-[0.2em] uppercase text-xs hover:underline decoration-2 underline-offset-4" href="#">Browse all events</a>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Featured Tournament -->
+<div class="lg:col-span-8 bg-surface-container-lowest relative group">
+<div class="aspect-video relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="professional esports tournament stage with large LED screens displaying abstract game graphics and audience silhouettes in blue lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUPklrqYyBa8gLDYH_voHUl_VXttyZ9sYrI9gT1hfq5GTymbm18rmbY00kd5Lnt9DVS-OubZW2H-6LBw5-3i0Dc-Qhl3linswV99efwc4qo0EqKvUltVwW8aQhUVtQNmLz1JYtYCFE45zeReHlQa8CkaSRZ1eTUP_xKctgBDKqiUew65uhNdGWbneBrAPA3tR7NgTUDyvudNCOcNTFSHtQlj073_RmAIqYcZsQGuTBQO3-FjiO5tIGJh0KbbsB_KHcPvYo34dECvc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black to-transparent"></div>
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="bg-tertiary text-on-tertiary-fixed px-3 py-1 text-[10px] font-black tracking-widest uppercase">Live</span>
+<span class="bg-black/60 backdrop-blur-md text-on-surface px-3 py-1 text-[10px] font-bold tracking-widest uppercase">2.4k Watching</span>
+</div>
+</div>
+<div class="p-8 flex flex-col md:flex-row justify-between items-center gap-6">
+<div>
+<h3 class="text-2xl headline-font font-bold uppercase mb-1">Global Apex Invitationals</h3>
+<p class="text-on-surface-variant text-sm">Regional Qualifiers - European Division</p>
+</div>
+<div class="flex items-center gap-4 bg-surface-container p-4">
+<div class="text-center px-4">
+<div class="text-2xl headline-font font-bold text-secondary">14</div>
+<div class="text-[10px] text-on-surface-variant uppercase">Slots Left</div>
+</div>
+<div class="w-px h-8 bg-outline-variant/30"></div>
+<button class="px-6 py-2 primary-gradient text-on-primary-fixed text-[10px] font-black tracking-widest uppercase rounded-sm">Register</button>
+</div>
+</div>
+</div>
+<!-- Mini Cards -->
+<div class="lg:col-span-4 flex flex-col gap-4">
+<div class="p-6 bg-surface-container flex items-center gap-4 border-l-4 border-primary">
+<div class="w-12 h-12 bg-surface-container-highest flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="military_tech">military_tech</span>
+</div>
+<div>
+<h4 class="font-bold text-sm uppercase">Midnight Siege</h4>
+<p class="text-xs text-on-surface-variant">Prize: $5,000</p>
+</div>
+<span class="ml-auto material-symbols-outlined text-outline-variant" data-icon="chevron_right">chevron_right</span>
+</div>
+<div class="p-6 bg-surface-container-high flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-container-highest flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary" data-icon="swords">swords</span>
+</div>
+<div>
+<h4 class="font-bold text-sm uppercase">Nexus Duel v.4</h4>
+<p class="text-xs text-on-surface-variant">Prize: $1,200</p>
+</div>
+<span class="ml-auto material-symbols-outlined text-outline-variant" data-icon="chevron_right">chevron_right</span>
+</div>
+<div class="p-6 bg-surface-container flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-container-highest flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary" data-icon="emoji_events">emoji_events</span>
+</div>
+<div>
+<h4 class="font-bold text-sm uppercase">Cyber Sprint</h4>
+<p class="text-xs text-on-surface-variant">Prize: Pro Gear Bundle</p>
+</div>
+<span class="ml-auto material-symbols-outlined text-outline-variant" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Subscription Section: Premium Experience -->
+<section class="py-24 bg-surface px-6 relative overflow-hidden">
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-[120%] h-[500px] bg-primary/5 blur-[120px] rounded-full"></div>
+<div class="container mx-auto relative z-10">
+<div class="max-w-4xl mx-auto bg-surface-container-highest border border-outline-variant/10 rounded-xl overflow-hidden shadow-2xl">
+<div class="grid md:grid-cols-2">
+<div class="p-12 flex flex-col justify-center gap-8">
+<div>
+<span class="text-secondary font-black tracking-[0.3em] uppercase text-[10px] mb-4 block">Membership Tier</span>
+<h2 class="text-4xl headline-font font-bold uppercase leading-tight mb-4">KINETIC <span class="text-primary italic">PRIME</span></h2>
+<p class="text-on-surface-variant">Unlock the full potential of your career. Kinetic Prime members get priority entry and exclusive perks designed for serious competitors.</p>
+</div>
+<ul class="space-y-4">
+<li class="flex items-center gap-3 text-sm">
+<span class="material-symbols-outlined text-primary" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                    Zero Entry Fees for Tier-1 Tournaments
+                                </li>
+<li class="flex items-center gap-3 text-sm">
+<span class="material-symbols-outlined text-primary" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                    2x Reward Multiplier on Daily Quests
+                                </li>
+<li class="flex items-center gap-3 text-sm">
+<span class="material-symbols-outlined text-primary" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                    Personalized Pro-Coach AI Assistant
+                                </li>
+</ul>
+<button class="w-full py-4 primary-gradient text-on-primary-fixed font-black headline-font text-sm tracking-widest uppercase rounded-sm glow-hover">
+                                Go Prime — $14.99/mo
+                            </button>
+</div>
+<div class="relative bg-surface-container p-12 flex items-center justify-center">
+<!-- Visual Perk Card Visualization -->
+<div class="glass-panel w-full aspect-[3/4] border border-primary/20 p-6 flex flex-col justify-between relative overflow-hidden group">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/10 to-transparent"></div>
+<div class="relative z-10">
+<div class="flex justify-between items-start mb-12">
+<div class="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="diamond" style="font-variation-settings: 'FILL' 1;">diamond</span>
+</div>
+<div class="text-right">
+<div class="text-[10px] font-bold text-on-surface-variant uppercase">Status</div>
+<div class="text-xs font-black text-secondary">ACTIVE</div>
+</div>
+</div>
+<div class="space-y-1">
+<div class="text-2xl headline-font font-bold tracking-tighter uppercase">Vault Key</div>
+<div class="text-[10px] font-bold tracking-widest text-on-surface-variant uppercase">Token #88219-KE</div>
+</div>
+</div>
+<div class="relative z-10">
+<div class="h-1 w-full bg-outline-variant/30 mb-4 overflow-hidden">
+<div class="h-full w-2/3 bg-secondary"></div>
+</div>
+<div class="flex justify-between items-center text-[10px] font-bold uppercase tracking-widest">
+<span>Perk Usage</span>
+<span class="text-secondary">68%</span>
+</div>
+</div>
+<!-- Decorative element -->
+<div class="absolute -top-10 -right-10 w-40 h-40 bg-primary/5 rounded-full blur-3xl"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant/10 py-12 px-6">
+<div class="container mx-auto grid grid-cols-2 md:grid-cols-4 gap-12">
+<div class="col-span-2">
+<div class="text-xl font-bold tracking-tighter text-primary uppercase headline-font mb-4">DKP Arena</div>
+<p class="text-on-surface-variant text-sm max-w-sm mb-6">Leading the digital frontier of competitive excellence. For the players, by the professionals.</p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-outline hover:text-secondary cursor-pointer" data-icon="brand_awareness">brand_awareness</span>
+<span class="material-symbols-outlined text-outline hover:text-secondary cursor-pointer" data-icon="sports_esports">sports_esports</span>
+<span class="material-symbols-outlined text-outline hover:text-secondary cursor-pointer" data-icon="public">public</span>
+</div>
+</div>
+<div>
+<h4 class="text-[10px] font-black tracking-widest uppercase mb-6 text-on-surface">Platform</h4>
+<ul class="space-y-4 text-sm text-on-surface-variant">
+<li><a class="hover:text-primary" href="#">Global Rankings</a></li>
+<li><a class="hover:text-primary" href="#">Tournament Rules</a></li>
+<li><a class="hover:text-primary" href="#">Fair Play Policy</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-[10px] font-black tracking-widest uppercase mb-6 text-on-surface">Support</h4>
+<ul class="space-y-4 text-sm text-on-surface-variant">
+<li><a class="hover:text-primary" href="#">Help Center</a></li>
+<li><a class="hover:text-primary" href="#">API Access</a></li>
+<li><a class="hover:text-primary" href="#">Privacy Portal</a></li>
+</ul>
+</div>
+</div>
+<div class="container mx-auto mt-12 pt-8 border-t border-outline-variant/10 flex flex-col md:flex-row justify-between gap-4 text-[10px] font-bold text-outline uppercase tracking-widest">
+<div>© 2024 DKP Arena Interactive. All Rights Reserved.</div>
+<div class="flex gap-8">
+<a href="#">Terms of Service</a>
+<a href="#">Cookie Policy</a>
+</div>
+</div>
+</footer>
+</main>
+<!-- SideNavBar (JSON Managed - Hidden on Small Screens) -->
+<aside class="fixed left-0 top-16 h-[calc(100vh-64px)] w-64 bg-[#060e20] shadow-[4px_0_24px_rgba(139,92,246,0.1)] hidden lg:flex flex-col py-8 gap-4 border-r border-[#6d758c]/5">
+<div class="px-6 mb-4">
+<div class="flex items-center gap-3">
+<img alt="Pro Player Profile" class="w-10 h-10 rounded-sm" data-alt="close-up of elite gamer profile photo with soft blue lighting and futuristic headset" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7XSUKnXFKTv1UYlAmGc2oV3R8ZrKgp3LdvQ0Lf4vvhqFQ09cut-asT3IPaS0R9f8CnTCRx3qo-80L141kgKO18U5QA8IcdP6-sbCp33hSdRykJ40mBmDeOo41q5hsQCwnZ4N5RZSBwzKzBFh3NvOBkUUEGBd3Vnl8YbMWG2ufr5j_JlZ0yHKKwwu3BW1pSw8hFlt8bYJJzrO7KmBHCEQGkMmSNTok97N5bU6gTFKB3IjP7tMqo_LVjcAa2EH8qvx1rudBG655Kkw"/>
+<div>
+<div class="font-['Inter'] font-medium uppercase tracking-widest text-[10px] text-on-surface">KINETIC_USER</div>
+<div class="text-[8px] font-black text-secondary tracking-widest">ELITE SUBSCRIBER</div>
+</div>
+</div>
+</div>
+<nav class="flex-1 px-4 flex flex-col gap-1">
+<div class="flex items-center gap-3 px-4 py-3 bg-[#141f38] text-[#ba9eff] border-l-4 border-[#8B5CF6] font-['Inter'] font-medium uppercase tracking-widest text-[10px] cursor-pointer">
+<span class="material-symbols-outlined text-lg" data-icon="dashboard">dashboard</span>
+                Dashboard
+            </div>
+<div class="flex items-center gap-3 px-4 py-3 text-[#6d758c] hover:bg-[#0f1930] hover:text-[#f5f7fa] hover:translate-x-1 transition-all duration-300 font-['Inter'] font-medium uppercase tracking-widest text-[10px] cursor-pointer">
+<span class="material-symbols-outlined text-lg" data-icon="emoji_events">emoji_events</span>
+                Tournaments
+            </div>
+<div class="flex items-center gap-3 px-4 py-3 text-[#6d758c] hover:bg-[#0f1930] hover:text-[#f5f7fa] hover:translate-x-1 transition-all duration-300 font-['Inter'] font-medium uppercase tracking-widest text-[10px] cursor-pointer">
+<span class="material-symbols-outlined text-lg" data-icon="psychology">psychology</span>
+                Training
+            </div>
+<div class="flex items-center gap-3 px-4 py-3 text-[#6d758c] hover:bg-[#0f1930] hover:text-[#f5f7fa] hover:translate-x-1 transition-all duration-300 font-['Inter'] font-medium uppercase tracking-widest text-[10px] cursor-pointer">
+<span class="material-symbols-outlined text-lg" data-icon="live_tv">live_tv</span>
+                Streams
+            </div>
+<div class="flex items-center gap-3 px-4 py-3 text-[#6d758c] hover:bg-[#0f1930] hover:text-[#f5f7fa] hover:translate-x-1 transition-all duration-300 font-['Inter'] font-medium uppercase tracking-widest text-[10px] cursor-pointer">
+<span class="material-symbols-outlined text-lg" data-icon="shopping_bag">shopping_bag</span>
+                Marketplace
+            </div>
+</nav>
+<div class="px-6 pb-4">
+<button class="w-full py-2 bg-primary/10 border border-primary/20 text-primary text-[10px] font-black tracking-[0.2em] uppercase hover:bg-primary hover:text-on-primary transition-all">UPGRADE TO PRO</button>
+</div>
+<div class="px-4 border-t border-[#6d758c]/10 pt-4 flex flex-col gap-1">
+<div class="flex items-center gap-3 px-4 py-2 text-[#6d758c] hover:text-[#f5f7fa] font-['Inter'] font-medium uppercase tracking-widest text-[10px] cursor-pointer">
+<span class="material-symbols-outlined text-lg" data-icon="settings">settings</span>
+                Settings
+            </div>
+<div class="flex items-center gap-3 px-4 py-2 text-[#6d758c] hover:text-[#f5f7fa] font-['Inter'] font-medium uppercase tracking-widest text-[10px] cursor-pointer">
+<span class="material-symbols-outlined text-lg" data-icon="help">help</span>
+                Support
+            </div>
+</div>
+</aside>
+</body></html>
